@@ -1,0 +1,269 @@
+{
+  "n_accounts": 30000,
+  "sep_total_balance": 1537381257.0,
+  "sep_par30_bal": 0.1936552111874745,
+  "sep_par60_bal": 0.12816478872943615,
+  "sep_par90_bal": 0.015598726659902295,
+  "sep_par30_accts": 0.22726666666666667,
+  "oct_default_rate": 0.2212,
+  "default_rate_by_bucket": {
+    "Current": 0.1383,
+    "1 month": 0.3395,
+    "2 months": 0.6914,
+    "3+ months": 0.7192
+  },
+  "share_of_oct_defaults_from_current": 0.4832730560578662,
+  "trend": {
+    "Apr": {
+      "balance": 1168268063,
+      "par60_bal": 0.1308,
+      "par90_bal": 0.0089,
+      "par60_accts": 0.1026,
+      "par90_accts": 0.0104
+    },
+    "May": {
+      "balance": 1210412763,
+      "par60_bal": 0.1216,
+      "par90_bal": 0.0105,
+      "par60_accts": 0.0989,
+      "par90_accts": 0.0114
+    },
+    "Jun": {
+      "balance": 1298989558,
+      "par60_bal": 0.1273,
+      "par90_bal": 0.0117,
+      "par60_accts": 0.1169,
+      "par90_accts": 0.0116
+    },
+    "Jul": {
+      "balance": 1411355065,
+      "par60_bal": 0.141,
+      "par90_bal": 0.0134,
+      "par60_accts": 0.1403,
+      "par90_accts": 0.013
+    },
+    "Aug": {
+      "balance": 1476195541,
+      "par60_bal": 0.1522,
+      "par90_bal": 0.018,
+      "par60_accts": 0.147,
+      "par90_accts": 0.0161
+    },
+    "Sep": {
+      "balance": 1537381257,
+      "par60_bal": 0.1282,
+      "par90_bal": 0.0156,
+      "par60_accts": 0.1043,
+      "par90_accts": 0.0154
+    }
+  },
+  "roll_rates": {
+    "Current": {
+      "Current": 0.9507,
+      "2 months": 0.0493,
+      "3+ months": 0.0
+    },
+    "2 months": {
+      "Current": 0.302,
+      "2 months": 0.6366,
+      "3+ months": 0.0613
+    },
+    "3+ months": {
+      "Current": 0.104,
+      "2 months": 0.3185,
+      "3+ months": 0.5775
+    }
+  },
+  "segments": {
+    "LIMIT_BAND": {
+      "Up to 50k": {
+        "accounts": 7676,
+        "balance": 172097578,
+        "par30_bal": 0.3024,
+        "default_rate_oct": 0.3179,
+        "bal_share": 0.1119
+      },
+      "50k-100k": {
+        "accounts": 4822,
+        "balance": 211531152,
+        "par30_bal": 0.2748,
+        "default_rate_oct": 0.258,
+        "bal_share": 0.1376
+      },
+      "100k-200k": {
+        "accounts": 7880,
+        "balance": 436970830,
+        "par30_bal": 0.1984,
+        "default_rate_oct": 0.1948,
+        "bal_share": 0.2842
+      },
+      "200k-300k": {
+        "accounts": 5059,
+        "balance": 331080683,
+        "par30_bal": 0.1573,
+        "default_rate_oct": 0.1605,
+        "bal_share": 0.2154
+      },
+      "Over 300k": {
+        "accounts": 4563,
+        "balance": 385701014,
+        "par30_bal": 0.1264,
+        "default_rate_oct": 0.1326,
+        "bal_share": 0.2509
+      }
+    },
+    "AGE_BAND": {
+      "Up to 25": {
+        "accounts": 3871,
+        "balance": 130130328,
+        "par30_bal": 0.2394,
+        "default_rate_oct": 0.2666,
+        "bal_share": 0.0846
+      },
+      "26-35": {
+        "accounts": 12938,
+        "balance": 691231672,
+        "par30_bal": 0.182,
+        "default_rate_oct": 0.1983,
+        "bal_share": 0.4496
+      },
+      "36-45": {
+        "accounts": 8522,
+        "balance": 465830394,
+        "par30_bal": 0.1969,
+        "default_rate_oct": 0.2184,
+        "bal_share": 0.303
+      },
+      "46-55": {
+        "accounts": 3825,
+        "balance": 203358194,
+        "par30_bal": 0.198,
+        "default_rate_oct": 0.2494,
+        "bal_share": 0.1323
+      },
+      "56+": {
+        "accounts": 844,
+        "balance": 46830669,
+        "par30_bal": 0.1873,
+        "default_rate_oct": 0.2654,
+        "bal_share": 0.0305
+      }
+    },
+    "EDU": {
+      "Graduate school": {
+        "accounts": 10585,
+        "balance": 517113866,
+        "par30_bal": 0.1693,
+        "default_rate_oct": 0.1923,
+        "bal_share": 0.3364
+      },
+      "High school": {
+        "accounts": 4917,
+        "balance": 233927049,
+        "par30_bal": 0.229,
+        "default_rate_oct": 0.2516,
+        "bal_share": 0.1522
+      },
+      "Other or unknown": {
+        "accounts": 468,
+        "balance": 33930848,
+        "par30_bal": 0.1149,
+        "default_rate_oct": 0.0705,
+        "bal_share": 0.0221
+      },
+      "University": {
+        "accounts": 14030,
+        "balance": 752409494,
+        "par30_bal": 0.2029,
+        "default_rate_oct": 0.2373,
+        "bal_share": 0.4894
+      }
+    },
+    "UTIL_BAND": {
+      "Under 30%": {
+        "accounts": 14793,
+        "balance": 171943465,
+        "par30_bal": 0.0888,
+        "default_rate_oct": 0.1831,
+        "bal_share": 0.1118
+      },
+      "30-60%": {
+        "accounts": 4306,
+        "balance": 279977254,
+        "par30_bal": 0.1566,
+        "default_rate_oct": 0.232,
+        "bal_share": 0.1821
+      },
+      "60-90%": {
+        "accounts": 4853,
+        "balance": 428370486,
+        "par30_bal": 0.2066,
+        "default_rate_oct": 0.2759,
+        "bal_share": 0.2786
+      },
+      "90%+": {
+        "accounts": 6048,
+        "balance": 657090052,
+        "par30_bal": 0.2284,
+        "default_rate_oct": 0.2629,
+        "bal_share": 0.4274
+      }
+    }
+  },
+  "conc_top1pct": 0.08435517436518351,
+  "conc_top10pct": 0.4479560069204096,
+  "conc_top20pct": 0.6612192853083547,
+  "zero_balance_accts": 2598,
+  "top10pct_par30_bal": 0.1754689170800228,
+  "top10pct_default_rate": 0.198,
+  "early_warning": {
+    "Behind 2+ months in Apr-Aug": {
+      "accounts": 3251,
+      "balance": 126082862,
+      "defaults_oct": 873,
+      "default_rate_oct": 0.2685
+    },
+    "Never behind, under 90% of limit": {
+      "accounts": 15942,
+      "balance": 645971949,
+      "defaults_oct": 1726,
+      "default_rate_oct": 0.1083
+    },
+    "Never behind, using 90%+ of limit": {
+      "accounts": 3989,
+      "balance": 467604554,
+      "defaults_oct": 608,
+      "default_rate_oct": 0.1524
+    }
+  },
+  "months_behind": {
+    "0": {
+      "accounts": 21620,
+      "default_rate_oct": 0.1275
+    },
+    "1": {
+      "accounts": 3494,
+      "default_rate_oct": 0.3223
+    },
+    "2": {
+      "accounts": 1567,
+      "default_rate_oct": 0.434
+    },
+    "3": {
+      "accounts": 1073,
+      "default_rate_oct": 0.548
+    },
+    "4": {
+      "accounts": 711,
+      "default_rate_oct": 0.5893
+    },
+    "5": {
+      "accounts": 597,
+      "default_rate_oct": 0.5712
+    },
+    "6": {
+      "accounts": 938,
+      "default_rate_oct": 0.774
+    }
+  }
+}
