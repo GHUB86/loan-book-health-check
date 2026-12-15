@@ -26,14 +26,14 @@ A worked example of a lender's loan-book health check, run in Python on 30,000 r
 | Default rate, limits up to NT$50,000 vs over NT$300,000 | 32% vs 13% |
 | Balance held by the largest 10% of accounts | 45% |
 
-The full write-up is in [report/loan-book-health-check-report.pdf](report/loan-book-health-check-report.pdf).
+The full write-up is in [the report (PDF)](report/upload-eb30f4b4bfbc1ae3.pdf).
 
-![Arrears snapshot](outputs/c1_september_snapshot.png)
-![Portfolio at risk trend](outputs/c2_monthly_par_trend.png)
-![Roll rates](outputs/c3_roll_rates.png)
-![Risk by segment](outputs/c4_segments.png)
-![Early warning](outputs/c5_early_warning.png)
-![Concentration](outputs/c6_concentration.png)
+![Arrears snapshot](outputs/upload-cdd850f09a253f6e.png)
+![Portfolio at risk trend](outputs/upload-0c40feabfaab3358.png)
+![Roll rates](outputs/upload-427ee48694b70f9c.png)
+![Risk by segment](outputs/upload-9fa3ef11f99be144.png)
+![Early warning](outputs/upload-a53beef9f4cc05b9.png)
+![Concentration](outputs/upload-db2bf83f0e7c310f.png)
 
 ## Run it yourself
 
